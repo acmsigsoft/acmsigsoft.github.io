@@ -136,7 +136,7 @@ pluralizelisttitles = false
 
 [[menu.main]]
     name       = "Proceedings of the ACM on Software Engineering (PACMSE)"
-    url        = "https://dl.acm.org/journal/pacmse"
+    url        = "/pacmse/"
     weight     = 2
     parent     = "menu.pubs"
 
