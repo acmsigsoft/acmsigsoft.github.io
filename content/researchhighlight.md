@@ -2,80 +2,79 @@
 title = "Research Highlights"
 +++
 
-Research Highlights
-===================
+Since 2020, SIGSOFT has recognized outstanding papers from its sponsored conferences that present significant, novel, and exciting results of interest to the broader computing community. Selected papers are recognized as **SIGSOFT Research Highlights** and may be nominated for further consideration by the [Research Highlights section](https://cacm.acm.org/section/research-highlights/) of the [Communications of the ACM](https://cacm.acm.org/) (CACM). Selection by SIGSOFT does not guarantee acceptance for publication in CACM.
 
-Starting in 2020, SIGSOFT is selecting papers from its sponsored conferences that show recent, significant, and exciting results that are also of general interest to the computer science research community. These papers, called **SIGSOFT Research Highlights**, are also recommended for consideration for the [Research Highlights section](https://cacm.acm.org/section/research-highlights/) of the [Communications of the ACM](https://cacm.acm.org).
+## SIGSOFT Research Highlights Papers
 
-Nomination Process
-------------------
+The [SIGSOFT Research Highlights Papers]({{< relref "researchhighlight-archive.md" >}}) page provides an archive of selected papers, their nomination statements, and past committees.
 
-The committee considers nominated papers from two sources:
+## Nomination Process and Criteria
 
-*   **Conference Organizers:** The chair of the SIGSOFT Research Highlights Committee will solicit nominations from the program chairs of SIGSOFT-sponsored conferences.
-*   **Community:** Any SIGSOFT member may nominate a paper appearing in a SIGSOFT conference, provided they do not have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest).
+The committee considers papers through two nomination channels:
 
-[//]: # (To nominate a paper, please fill in [the nomination form]&#40;https://forms.office.com/Pages/ResponsePage.aspx?id=cZYxzedSaEqvqfz4-J8J6rl3q4pHT1JHiS3Dx-uvXptURFo3WDRGTFUxNFFHREVSUEE2NTcwWUdDRy4u&#41;.)
+- **Conference Organizers:** The Chair and committee members solicit nominations from the program chairs of SIGSOFT-sponsored or co-sponsored conferences. Committee members may also identify outstanding papers proactively, including recipients of distinguished paper awards. Eligibility is not limited to award-winning papers.
+- **Community:** Any SIGSOFT member may nominate an eligible paper, provided they have no [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with the nominated work.
 
-_By submitting a nomination statement, nominators authorize the SIGSOFT Research Highlights Committee to reuse all or a portion of the statement for the purpose of nominating the paper further as a CACM Research Highlight, if applicable._
+Self-nominations are not permitted. Authors and co-authors may not nominate their own papers.
 
-SIGSOFT Research Highlights Committee
--------------------------------------
+The committee evaluates nominations according to the following criteria, aligned with the CACM Research Highlights criteria:
 
-*   [Silvia Abrahão](mailto:sabrahao@dsic.upv.es), Universitat Politècnica de València (Chair)
-*   [Nicole Novielli](http://collab.di.uniba.it/nicole/), University of Bari
-*   [Michael Pradel](https://software-lab.org/people/Michael_Pradel.html), University of Stuttgart
-*   [Saurabh Sinha](https://researcher.watson.ibm.com/researcher/view.php?person=us-sinhas), IBM Research
-*   [Sebastian Uchitel](https://lafhis.dc.uba.ar/~suchitel), University of Buenos Aires
-*   [Dongmei Zhang](https://www.microsoft.com/en-us/research/people/dongmeiz/), Microsoft Research
+- **Research excellence:** The paper should present a significant and novel research contribution, demonstrating strong technical quality and scientific merit.
+- **Broad relevance:** The paper should address a problem or present results of significant interest to the broader computing community, beyond its immediate research area. Its main contributions and significance should be accessible to non-specialists.
+- **Distinctive impact:** The paper should stand out even among other strong contributions in its field through the originality of its ideas, the importance of the problem addressed, the strength of its results, or its potential to influence future research and practice.
 
-SIGSOFT Research Highlights Papers
-----------------------------------
+## Call for Nominations (2026)
 
-[QDiff: Differential Testing of Quantum Software Stacks](https://ieeexplore.ieee.org/document/9678792)
+SIGSOFT members are invited to nominate papers presented at the 2026 edition of an eligible SIGSOFT-sponsored or co-sponsored conference, regardless of their formal publication date, using the [nomination form](https://docs.google.com/forms/d/e/1FAIpQLSfSY4Wn6QFDePnnNYvvWjYuhcYVi6lMbG1NFftVSGXH8gpY3w/viewform?usp=dialog). The nomination deadline is **12 March 2027 (AoE)**.
 
-J. Wang, Q. Zhang, G.H. Xu, M. Kim
+Nominations should include the paper details and a concise statement explaining how the work meets the selection criteria.
 
-**Venue:** ASE 2021
+Nominators will be asked to indicate whether they consent to the publication of all or part of their nomination statement on the SIGSOFT Research Highlights website if the nominated paper is selected.
 
-**Nomination Statement:** This paper presents a three-stage approach for testing quantum compilers and simulators that are part of the software stack for quantum computers. The authors note three main challenges for testing quantum software stacks including (i) generating semantically equivalent programs for testing compilers, (ii) exposing and examining bugs in quantum simulators and hardware, and (iii) interpreting measurements from the results of running quantum programs given their probabilistic nature. To address these three issues the authors develop QDiff which introduces three main features that align with the challenges listed above, namely: (i) it is capable of generating logically equivalent quantum programs using a set of equivalent gate transformation rules, (ii) a process for selecting subsets of said programs to run on hardware, and (iii) it can determine the how many measurements are needed for a reliable comparison between equivalent programs to detect potential issues. Quantum computing continues to grow in popularity, particularly as quantum supremacy for certain classes of algorithms has now been illustrated. Testing the software stack for these programs will likely be an important topic of research moving forward, therefore, I believe that this line is both important, and given the focus on automation, is appropriate for ACM research highlights: Important topic; Equivalent gate Transformation and mutation are interesting applications of testing techniques in the quantum domain; Well-motivated problem; Promising preliminary results
+*By submitting a nomination statement, nominators authorize the SIGSOFT Research Highlights Committee to reuse all or part of that statement when nominating the paper for further consideration as a CACM Research Highlight, where applicable.*
 
-[Boosting fuzzer efficiency: an information theoretic perspective](https://dl.acm.org/doi/10.1145/3368089.3409748)
+### Eligible Conferences
 
-M. Böhme, V.J.M. Manès, S.K. Cha
+The 2026 SIGSOFT Research Highlights selection cycle covers papers presented at the 2026 editions of the following SIGSOFT-sponsored or co-sponsored conferences:
 
-**Venue:** ESEC/FSE 2020
+- ASE (Automated Software Engineering Conference)
+- AIWare (International Conference on AI-powered Software)
+- DEBS (International Conference on Distributed and Event-based Systems)
+- FSE (International Conference on the Foundations of Software Engineering)
+- ICPE (International Conference on Performance Engineering)
+- ICSE (International Conference on Software Engineering) and the following co-located conferences:
 
-**Nomination Statement:** Fuzzing is one of the most successful software testing approaches for finding security vulnerabilities and is widely used in practice. Since many security faults are the result of malicious inputs, fuzzing probes an application with a large number of malformed inputs over a long period, continuously exercising the system in unintended ways. An important research direction for fuzzing is to find more efficient and effective ways to select inputs so that faults can be found quickly and that the inputs exercise (or cover) a large part of the software�s codebase. This paper reaches outside of software engineering for a solution, and leverages a novel use of information theory to improve a fuzzer�s efficiency. It uses Shannon�s entropy as a metric of the quality of input seeds, and drives the fuzzing towards those inputs by maximizing this metric. This idea was implemented in an existing fuzzer and as a result the extension is now turned on by default. While this paper makes contributions to fuzzing, it also advances the use of information theory for testing. The authors have made all of their artifacts available for the general research community and were awarded the reusable and functional artifacts badges from ACM.
+  - AST (International Conference on Automation of Software Test)
+  - CAIN (International Conference on AI Engineering – Software Engineering for AI)
+  - FORGE (International Conference on AI Foundation Models and Software Engineering)
+  - FormaliSE (International Conference on Formal Methods in Software Engineering)
+  - ICPC (International Conference on Program Comprehension)
+  - MOBILESoft (International Conference on Mobile Software Engineering and Systems)
+  - MSR (International Conference on Mining Software Repositories)
+  - SEAMS (International Conference on Software Engineering for Adaptive and Self-Managing Systems)
+  - TechDebt (International Conference on Technical Debt)
+- Internetware (International Conference on Internetware)
+- ISSTA (International Symposium on Software Testing & Analysis)
+- MODELS (International Conference on Model-Driven Engineering Languages and Systems) and the following co-located conferences:
 
-[A Tale from the Trenches: Cognitive Biases and Software Development](https://dl.acm.org/doi/10.1145/3377811.3380330)
+  - SAM (System Analysis and Modelling Conference)
+  - EDTconf (International Conference on Engineering Digital Twins)
 
-S. Chattopadhyay, N. Nelson, A. Au, N. Morales, C. Sanchez, R. Pandita, and A. Sarma
+## SIGSOFT Research Highlights Committee
 
-**Venue:** ICSE 2020
+- [Silvia Abrahão](https://sabrahao.wixsite.com/dsic-upv), Universitat Politècnica de València, Spain (Chair)
+- [Kelly Blincoe](https://profiles.auckland.ac.nz/k-blincoe), University of Auckland, New Zealand
+- [Corina Pasareanu](https://www.andrew.cmu.edu/user/pcorina/), Carnegie Mellon University / NASA Ames, United States
+- [Manuel Wimmer](https://se.jku.at/manuel-wimmer/), Johannes Kepler University Linz (JKU), Austria
+- [Tao Xie](https://taoxiease.github.io/), Peking University, China
+- [Andreas Zeller](https://cispa.de/en/people/zeller), CISPA Helmholtz Center for Information Security, Germany
 
-**Nomination Statement:** Cognitive biases impact decision-making in many spheres of human activity, including software development. If left unchecked, cognitive biases can lead to negative outcomes which, in the case of software development, include inferior solutions and the need to reverse design decisions later in the development process. This paper presents the first field study of the effects of cognitive biases in software development. In contrast to prior work which was conducted in controlled environments, this study analyzed data primarily collected from software developers' daily work. The study offers a rich perspective on how cognitive biases manifest themselves in practice with insights for many stakeholders, including developers, their managers, and the builders of software development tools. These insights for improving software development tools and practices also have the potential to apply more broadly to the use of software technology in general.
+### Committee Composition and Selection Process
 
-[Here We Go Again: Why Is It Difficult for Developers to Learn Another Programming Language?](https://doi.org/10.1145/3377811.3380352)
+The SIGSOFT Research Highlights Committee consists of the Chair and five members selected to bring complementary research expertise and diverse perspectives across the software engineering community. Members coordinate nominations from assigned SIGSOFT-sponsored or co-sponsored conferences in collaboration with the Chair.
 
-N. Shrestha, C. Botta, T. Barik, C. Parnin
+The Research Highlights Chair and committee members normally serve two-year terms, renewable for one additional two-year term. Committee appointments are staggered to ensure continuity and facilitate the transfer of experience between successive committees.
 
-**Venue:** ICSE 2020
+The Chair reviews nominations for eligibility and completeness. The committee evaluates eligible nominations according to the criteria described above, in accordance with ACM conflict-of-interest guidelines. The committee normally selects three to five SIGSOFT Research Highlights annually, although fewer may be selected depending on the quality and suitability of the nominations.
 
-**Nomination Statement:** It is not uncommon for programmers to have to learn a new programming language, yet relatively few resources exist to facilitate this transition. This study carefully documents why it is difficult for proficient programmers to learn a different language. The study effectively leverages two complementary sources of data: Stack Overflow posts and interviews with programmers. Through this synergy, it provides a rich illustration of how knowledge of one language can interfere with learning. The study also provides insights on the source of confusion caused by old habits and attempts at mapping between languages. The paper provides an important reminder that software technologies do not exist in isolation.
-
-[How does misconfiguration of analytic services compromise mobile privacy?](https://doi.org/10.1145/3377811.3380401)
-
-X. Zhang, X. Wang, R. Slavin, T. Breaux, J. Niu
-
-**Venue:** ICSE 2020
-
-**Nomination Statement:** Popular mobile applications (apps) typically rely on a third-party analytic service to collect usage profiles data for their users. Analytics services present a privacy risk because their interface enables app developers to channel personally-identifiable information (PII) to the services. This paper reports on a deep technical investigation of how analytic services are used by popular apps with respect to privacy protection. Its findings are both clear and unsettling: over 12% of apps studied provide PII to their analytics services, in many cases in direct violation of the app's own privacy policy. These results have implications for practically all stakeholders of the mobile software ecosystem including, notably, most app users.
-
-[White-box fairness testing through adversarial sampling](https://doi.org/10.1145/3377811.3380331)
-
-P. Zhang, J. Wang, J. Sun, G. Dong, X. Wang, X. Wang, J.S. Dong, and T. Dai
-
-**Venue:** ICSE 2020
-
-**Nomination Statement:** Deep neural networks (DNNs) have demonstrated their effectiveness in multiple important application contexts, from face recognition, to medical diagnosis, fraud detection, and others. Especially when DNNs work with human-related characteristics, it is of paramount importance to ensure that they show fair behavior. However, because of societal bias often occurring in the training data, the resulting DNNs may introduce discrimination unintentionally. To address this problem, the paper proposes a scalable approach for generating individual discriminatory instances of DNNs. By generating several instances, it is possible to retrain a DNN to reduce discrimination. The approach is evaluated by comparing it with other two from the state of the art. The evaluation is performed on three significant datasets and shows a more effective search space exploration as well as the possibility to generate a larger number of individual discriminatory instances using significantly less time. This paper provides a contribution that is cross-cutting two disciplines, software engineering and machine learning, and paves the way toward improving the quality of DNNs and their usability in societal contexts.
+SIGSOFT may nominate up to five papers per year to CACM. For conferences whose proceedings are published outside ACM, the Committee consults the CACM Research Highlights editors before launching the annual call for nominations to clarify eligibility and potential republication rights at the conference level.
